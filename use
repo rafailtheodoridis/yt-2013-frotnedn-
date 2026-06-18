@@ -1,0 +1,5 @@
+npm install
+node yt2013setup.js
+node post_config_setup.js
+back cd back 
+node backend.js
